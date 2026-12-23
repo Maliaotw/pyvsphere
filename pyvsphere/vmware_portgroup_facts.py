@@ -116,7 +116,7 @@ def vmware_portgroup_facts(VcenterConfig: VcenterConfig,esxi_hostname):
     """
     retutn dict
     {
-        '172.16.10.16': [
+        '192.0.2.16': [
             {
                 'portgroup': 'VM Network',
                 'vlan_id': 0,

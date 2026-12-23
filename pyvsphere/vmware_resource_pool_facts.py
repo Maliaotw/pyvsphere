@@ -27,7 +27,7 @@ def vmware_resource_pool_facts(VcenterConfig: VcenterConfig):
              'mem_allocation_shares_level': "'normal' -> <class "'pyVmomi.VmomiSupport.vim.SharesInfo.Level'>",
              'name': "'Resources' -> <class 'str'>",
              'overall_status': "'green' -> <class 'pyVmomi.VmomiSupport.vim.ManagedEntity.Status'>",
-             'owner': "'172.16.10.16' -> <class 'str'>",
+             'owner': "'192.0.2.16' -> <class 'str'>",
              'runtime_cpu_max_usage': "29442 -> <class 'pyVmomi.VmomiSupport.long'>",
              'runtime_cpu_overall_usage': "16401 -> <class 'pyVmomi.VmomiSupport.long'>",
              'runtime_cpu_reservation_used': "0 -> <class 'pyVmomi.VmomiSupport.long'>",

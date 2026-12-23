@@ -151,7 +151,7 @@ instance:
         "hw_datastores": [
             "ds_226_3"
         ],
-        "hw_esxi_host": "10.76.33.226",
+        "hw_esxi_host": "192.0.2.226",
         "hw_eth0": {
             "addresstype": "assigned",
             "ipaddresses": null,
@@ -226,7 +226,7 @@ def vmware_guest_facts(VcenterConfig:VcenterConfig,show_attribute=False,datacent
         "hw_datastores": [
             "ds_226_3"
         ],
-        "hw_esxi_host": "10.76.33.226",
+        "hw_esxi_host": "192.0.2.226",
         "hw_eth0": {
             "addresstype": "assigned",
             "ipaddresses": null,
