@@ -69,7 +69,7 @@ hosts_vswitch_facts:
     returned: on success
     type: dict
     sample: {
-        "10.76.33.218": {
+        "192.0.2.218": {
             "vSwitch0": {
                 "mtu": 1500,
                 "num_ports": 128,

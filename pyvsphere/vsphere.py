@@ -263,5 +263,12 @@ class Vsphere:
 
 
 if __name__ == '__main__':
-    vcenterconfig = VcenterConfig(hostname='192.168.10.1', username='abc', password='123456')
+    import os
+
+    # 連線資訊從環境變數讀取，不要寫死在程式碼裡
+    vcenterconfig = VcenterConfig(
+        hostname=os.environ['VCENTER_HOST'],
+        username=os.environ['VCENTER_USER'],
+        password=os.environ['VCENTER_PASSWORD'],
+    )
     vsphere = Vsphere(vcenterconfig)
